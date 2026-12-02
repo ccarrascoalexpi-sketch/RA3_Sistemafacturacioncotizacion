@@ -1,0 +1,10 @@
+digraph G { graph [bgcolor="white",pad="0.18",nodesep="0.28",ranksep="0.45",dpi=180]; node [shape=record,fontname="DejaVu Sans",fontsize=10,style=filled,fillcolor="#f5f7fa",color="#35485e",margin="0.10,0.07"]; edge [fontname="DejaVu Sans",fontsize=9,color="#35485e"]; rankdir=LR; {rank=same; A; X;}
+B [label="BORRADOR"];
+R [label="EN REVISIÓN"];
+A [label="APROBADA"];
+X [label="RECHAZADA"];
+B -> R [label=" enviarARevision() [hay ítems]"];
+R -> A [label=" aprobar()"];
+R -> X [label=" rechazar()"];
+B -> X [label=" rechazar()"];
+}

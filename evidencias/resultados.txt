@@ -1,0 +1,20 @@
+OK | Revisión vacía bloqueada
+OK | Aprobación directa bloqueada
+OK | Mayorista debajo del umbral = 24.950000000000003
+OK | Rechazo desde revisión
+OK | Edición de rechazada bloqueada
+OK | Auditoría de acciones bloqueadas
+OK | Observer actualiza tabla y auditoría
+OK | Regular = 708.0
+OK | Mayorista desde 500 = 90.0
+OK | Total mayorista = 601.8
+OK | Promocional = 566.4
+OK | Agregar combo
+OK | Undo agregado
+OK | Redo agregado
+OK | Eliminar último
+OK | Undo eliminación
+OK | Redo eliminación
+OK | Revisión deshabilita edición y descuento en GUI
+OK | Aprobada bloquea Undo en GUI
+TODAS LAS VERIFICACIONES PASARON

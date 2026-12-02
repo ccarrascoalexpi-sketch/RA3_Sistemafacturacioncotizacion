@@ -1,0 +1,9 @@
+digraph G { graph [bgcolor="white",pad="0.18",nodesep="0.28",ranksep="0.45",dpi=180]; node [shape=record,fontname="DejaVu Sans",fontsize=10,style=filled,fillcolor="#f5f7fa",color="#35485e",margin="0.10,0.07"]; edge [fontname="DejaVu Sans",fontsize=9,color="#35485e"]; {rank=same; A; R;}
+C [label="{Cotizacion|- observers: List<CotizacionObserver>|+ agregarObserver(o)\l+ notificar(evento)\l}"];
+O [label="{«interface»\nCotizacionObserver|+ actualizar(c, evento)}"];
+A [label="{AuditoriaLogObserver|- salidaLog: Consumer<String>|+ actualizar(c, evento)}"];
+R [label="{ResumenFinancieroObserver|- actualizadorUI: Consumer<Cotizacion>|+ actualizar(c, evento)}"];
+C -> O [label=" 0..*",arrowhead=vee];
+A -> O [style=dashed,arrowhead=empty];
+R -> O [style=dashed,arrowhead=empty];
+}

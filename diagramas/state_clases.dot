@@ -1,0 +1,13 @@
+digraph G { graph [bgcolor="white",pad="0.18",nodesep="0.28",ranksep="0.45",dpi=180]; node [shape=record,fontname="DejaVu Sans",fontsize=10,style=filled,fillcolor="#f5f7fa",color="#35485e",margin="0.10,0.07"]; edge [fontname="DejaVu Sans",fontsize=9,color="#35485e"]; {rank=same; B; R; A; X;}
+C [label="{Cotizacion|- estadoActual: EstadoCotizacion|+ setEstado(e)\l+ agregarItem(i)\l+ enviarARevision()\l+ aprobar() / rechazar()\l}"];
+I [label="{«interface»\nEstadoCotizacion|+ agregarItem(c,i) / eliminarItem(c,i)\l+ enviarARevision(c)\l+ aprobar(c) / rechazar(c)\l+ getNombreEstado()\l}"];
+B [label="{EstadoBorrador|Edición permitida}"];
+R [label="{EstadoEnRevision|Sin edición de ítems}"];
+A [label="{EstadoAprobada|Sin edición de ítems}"];
+X [label="{EstadoRechazada|Sin edición de ítems}"];
+C -> I [arrowhead=vee];
+B -> I [style=dashed,arrowhead=empty];
+R -> I [style=dashed,arrowhead=empty];
+A -> I [style=dashed,arrowhead=empty];
+X -> I [style=dashed,arrowhead=empty];
+}
